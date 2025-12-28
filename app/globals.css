@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: rgb(9, 9, 63);;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: rgb(9, 9, 63);;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+   overflow-x: hidden;
+   color: rgb(9, 9, 63);
+}
+*{
+   /* color: rgb(9, 9, 63); */
+   font-family: sans-serif;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 1s ease-in-out infinite;
+}
